@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy - Everyday Motivation</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; line-height: 1.65; max-width: 900px; margin: 40px auto; padding: 0 20px; color: #111827; }
+    h1, h2 { line-height: 1.25; }
+    a { color: #2563eb; }
+    .muted { color: #6b7280; }
+    code { background: #f3f4f6; padding: 1px 5px; border-radius: 4px; }
+  </style>
+</head>
+<body>
+  <h1>Privacy Policy — Everyday Motivation</h1>
+  <p class="muted">Effective date: September 5, 2026 · Publisher: Shubhransh Jagota · Contact: <a href="mailto:agentmakemerich@gmail.com">agentmakemerich@gmail.com</a></p>
+
+  <h2>What this is</h2>
+  <p>Everyday Motivation is a browser extension that replaces your new tab with a short motivational quote over a full-screen photo, and adds a toolbar popup and a settings (options) page. It is designed to be private and fully offline: everything it does — choosing a quote, rotating photos and styles, and composing poster images — happens entirely on your own device.</p>
+  <p><strong>In one sentence: the extension collects nothing, sends nothing, and makes no network requests of any kind.</strong> There is no account, no sign-in, no analytics, no telemetry, no advertising, and no server.</p>
+
+  <h2>What is stored, and why</h2>
+  <p>The extension saves only your own settings and its own app state, using the browser's built-in extension storage. There are three small pieces of stored data:</p>
+  <ul>
+    <li><strong>Your settings and preferences</strong> (<code>chrome.storage.sync</code>): your choices only — whether the new-tab poster is on, which quote packs and categories you selected, the poster style and shape, whether the clock is shown, and your "quote of the day" pinning choice. Because this uses the browser's sync storage, if you are signed in to your browser it may roam these preferences across your own devices. These are preferences only — no identifiers, no personal information.</li>
+    <li><strong>Rotation state and the last-shown quote</strong> (<code>chrome.storage.local</code>, plus a small <code>localStorage</code> first-paint cache): a short list of recently shown items, the date a new quote was last shown, and — if pinning is on — which quote is pinned for the day, so you don't see the same quote, photo, or style twice in a row. A tiny cache of the current quote's text and your light/dark theme lets the page paint instantly without a flash. All of this stays on your device and is never synced or transmitted.</li>
+    <li><strong>Background images you add</strong> (<code>chrome.storage.local</code>): if you add your own background images from the settings page, they are stored on your device only, as local image data. They are never uploaded, never synced to other devices, and never leave your browser.</li>
+  </ul>
+  <p>That is the complete list of what the extension stores.</p>
+
+  <h2>Data we do NOT collect</h2>
+  <p>The extension does not read, collect, store, or transmit any of the following:</p>
+  <ul>
+    <li>Your browsing history, the pages you visit, or their content</li>
+    <li>Keystrokes, form inputs, or clipboard contents</li>
+    <li>Your location</li>
+    <li>Names, email addresses, account details, or any personal identifiers</li>
+    <li>Advertising or tracking identifiers, cookies, or fingerprints</li>
+    <li>Usage analytics or telemetry of any kind</li>
+  </ul>
+  <p>The extension requests a single browser permission — <strong>storage</strong> — used solely to save the settings and app state described above. It requests no access to the websites you visit and never reads or changes the content of any web page.</p>
+
+  <h2>No network, no sharing, no sale</h2>
+  <p>The extension makes <strong>zero network requests</strong>. Its content security policy sets <code>connect-src 'none'</code>, so it has no code path that can contact any server. All quotes and photos are bundled inside the extension and rendered locally.</p>
+  <p>Because nothing is ever sent off your device:</p>
+  <ul>
+    <li><strong>No data is shared</strong> with the developer or any third party.</li>
+    <li><strong>No data is sold</strong>, rented, or used for advertising.</li>
+    <li><strong>Nothing leaves your device</strong>, ever.</li>
+  </ul>
+  <p>The settings page includes one optional <strong>Donate</strong> link. If you choose to click it, your browser opens that donation page in a new tab — a normal outbound link you initiate. The extension itself still makes no network requests and sends no data of any kind; no information about you is included in that link.</p>
+
+  <h2>Your controls</h2>
+  <ul>
+    <li><strong>Change your settings</strong> at any time from the extension's settings (options) page or the toolbar popup. You can reset all settings to their defaults there.</li>
+    <li><strong>Remove background images</strong> you added from the settings page; removing them deletes them from your device.</li>
+    <li><strong>Uninstall the extension</strong> to remove it and its stored settings, rotation state, and any images you added. You may also clear the extension's data through your browser's extension controls. If your preferences were synced by your browser, signing out of or clearing sync in your browser removes the synced copy as well.</li>
+  </ul>
+
+  <h2>Children</h2>
+  <p>The extension does not knowingly collect any data from anyone, including children. Because it collects no personal information at all, it does not build profiles of, or gather data about, users of any age.</p>
+
+  <h2>Changes to this policy</h2>
+  <p>If this policy changes, the updated version will be posted on this page and the effective date above will be updated. Material changes will be reflected here before they take effect.</p>
+
+  <h2>Contact</h2>
+  <p>Questions about this policy or the extension: <a href="mailto:agentmakemerich@gmail.com">agentmakemerich@gmail.com</a>.</p>
+</body>
+</html>
